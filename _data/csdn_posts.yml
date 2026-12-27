@@ -1,31 +1,31 @@
-last_updated: '2026-12-26 10:49:36'
+last_updated: '2026-12-27 10:34:20'
 total_count: 246
 articles:
 - title: OpenClaw 记忆体系：五层记忆、Dreaming 晋升与双通道召回
   link: https://blog.csdn.net/Lvyizhuo/article/details/173059633
   date: '2026-12-25'
   excerpt: OpenClaw采用文件化记忆体系，基于五层模型（指令、精选、情景、前瞻、审阅）实现可追溯、可解释的记忆管理。核心设计强调“写入即记忆”，通过来源（provenance）约束与Dreaming三阶段整合（light→REM→deep），确保内容可信并可控晋升。记忆写入路径包括每日笔记、压缩前flus...
-  views: '109'
+  views: '216'
 - title: Claude Code Agent View：多会话调度、peek 与后台运行全解
   link: https://blog.csdn.net/Lvyizhuo/article/details/173059567
   date: '2026-12-25'
   excerpt: Claude Code 的 Agent View 是一个集中管理后台会话的CLI面板，支持多任务并行调度。通过claude agents启动，以列表形式展示会话状态、最近输出及等待情况，实现会话的peek、attach与快速切换。会话由supervisor进程托管，支持worktree隔离，确保文件...
-  views: '337'
+  views: '507'
 - title: 【计算基础｜系统24】【工程实战】Linux 性能排查全景
   link: https://blog.csdn.net/Lvyizhuo/article/details/172939657
   date: '2026-12-24'
   excerpt: 本文系统讲解Linux性能排查全景：先讲USE/RED方法论，再按CPU、内存、磁盘IO、网络四大类给出命令速查（uptime、mpstat、pidstat、perf、free、vmstat、iostat、ss、tcpdump等），最后用四个真实场景串起完整排查流程，并讲清火焰图怎么看。所有命令输出...
-  views: '263'
+  views: '267'
 - title: 【计算基础｜系统23】【工程实战】高性能 IO 编程：epoll/Reactor 与零拷贝
   link: https://blog.csdn.net/Lvyizhuo/article/details/172939235
   date: '2026-12-23'
   excerpt: 本文通过实战对比多路复用（epoll/Reactor）与多线程模型，验证高性能IO设计。使用Python selectors手写echo server，实测200个空闲连接下，多路复用版内存仅增100KB，多线程版暴涨8.7MB；QPS达3.96万，为多线程版的1.7倍。结合strace捕获epol...
-  views: '292'
+  views: '297'
 - title: 【计算基础｜系统22】高性能网络模式与一致性哈希
   link: https://blog.csdn.net/Lvyizhuo/article/details/172937831
   date: '2026-12-23'
   excerpt: 本文深入解析高性能网络编程的两大核心：Reactor与Proactor模式，以及一致性哈希。Reactor通过事件循环+回调机制，实现单线程高效处理海量连接（如Redis），而多线程与主从Reactor模型则进一步提升并发能力（如Netty、Nginx）。Proactor则将IO操作异步化，由内核完...
-  views: '200'
+  views: '203'
 - title: 【计算基础｜系统20】零拷贝
   link: https://blog.csdn.net/Lvyizhuo/article/details/171423338
   date: '2026-11-30'
@@ -52,7 +52,7 @@ articles:
   date: '2026-11-28'
   excerpt: 本文深入解析物理内存管理与OOM机制：从页帧、伙伴系统（解决外部碎片）、slab分配器（高效管理小对象）到页缓存（提升文件读写性能）。重点揭示free
     -h中available才是真实可用内存，buff/cache可被回收；详解缓存污染及应对策略。结合Mermaid图示与实测命令，厘清内存分配逻辑，...
-  views: '169'
+  views: '170'
 - title: 【计算基础｜系统16】虚拟内存
   link: https://blog.csdn.net/Lvyizhuo/article/details/171360542
   date: '2026-11-28'
@@ -78,7 +78,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/171226075
   date: '2026-11-26'
   excerpt: 多个线程共享数据时，若未同步，count += 1 的“读-改-写”过程可能被中断，导致竞态条件，结果远低于预期。通过互斥锁（Lock）可保护临界区，确保原子性。进一步，自旋锁适用于极短持有场景，而读写锁（RWLock）优化读多写少场景。条件变量（Condition）实现生产者-消费者模型，配合信号...
-  views: '277'
+  views: '278'
 - title: 【计算基础｜系统10】进程与线程
   link: https://blog.csdn.net/Lvyizhuo/article/details/171225895
   date: '2026-11-25'
@@ -118,7 +118,7 @@ articles:
   date: '2026-11-22'
   excerpt: 本文详解Ubuntu系统中权限管理、用户操作与软件安装核心技能：通过ls -l理解文件权限位，使用chmod和chown控制访问；掌握SUID、SGID、Sticky
     Bit等特殊权限；利用useradd、sudo创建可提权用户；通过apt命令高效安装、更新软件，并结合国内源加速。内容实用，适用于日...
-  views: '400'
+  views: '401'
 - title: 【计算基础｜系统05】【上手】进程、服务、定时任务与网络命令
   link: https://blog.csdn.net/Lvyizhuo/article/details/171159743
   date: '2026-11-22'
@@ -148,7 +148,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/170970695
   date: '2026-11-19'
   excerpt: Redis Cluster 通过16384个哈希槽实现数据分片，解决主从架构的容量与写扩展瓶颈。客户端根据CRC16(key)&16383定位槽，遇MOVED重定向至正确节点并缓存映射；迁移中出现ASK临时重定向。集群使用Gossip协议维护状态，支持动态扩缩容，通过reshard迁移槽位，主从节点...
-  views: '455'
+  views: '456'
 - title: 【计算基础｜Redis17】高可用（中）：哨兵
   link: https://blog.csdn.net/Lvyizhuo/article/details/170970324
   date: '2026-11-19'
@@ -240,7 +240,7 @@ articles:
   date: '2026-11-10'
   excerpt: 本文详细记录了在 Apple Silicon Mac 上本地部署 IndexTTS 2.5 的完整流程，涵盖环境配置、依赖管理、权重下载及常见问题排查。重点解决
     Mac 系统下 uv 全局安装、避免 --all-extras 导致的 CUDA 依赖报错，并推荐使用 ModelScope 下载模型以规...
-  views: '1116'
+  views: '1121'
 - title: 【开发工具（Python项目）｜uv】—— Python项目管理实战-uv原理命令与工程规范全指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/170370473
   date: '2026-11-10'
@@ -302,7 +302,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/168975432
   date: '2026-10-24'
   excerpt: 无索引UPDATE导致全表锁，因行锁基于索引，全表扫描逐行加X锁且RR下不匹配行锁不释放。间隙锁防幻读仅限当前读，RC无间隙锁故可能幻读。死锁四条件缺一不可，常见于交叉加锁、索引顺序不同、间隙锁冲突等场景。InnoDB通过等待图检测死锁，回滚代价小的事务（1213）。预防关键：固定加锁顺序、拆分事务...
-  views: '110'
+  views: '111'
 - title: 【计算基础｜MySQL14】MySQL 锁（上）：种类与加锁规则
   link: https://blog.csdn.net/Lvyizhuo/article/details/168975421
   date: '2026-10-24'
@@ -404,7 +404,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/167785055
   date: '2026-10-13'
   excerpt: 本文深入解析网络层核心协议：IP与ICMP。IP负责寻址与路由，具不可靠、无连接、尽最大努力交付特性，通过版本、TTL、协议号等字段实现数据包传输；ICMP用于错误报告与探测，如ping和traceroute即基于此。重点讲解了IPv4首部结构、特殊地址（如127.0.0.1）、子网划分与CIDR计...
-  views: '321'
+  views: '322'
 - title: 【计算基础｜网络13】UDP 与可靠传输
   link: https://blog.csdn.net/Lvyizhuo/article/details/167784848
   date: '2026-10-13'
@@ -420,7 +420,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/167669473
   date: '2026-10-12'
   excerpt: 本文详解TCP拥塞控制机制，解析慢启动、拥塞避免、快重传与快恢复四算法协同逻辑，对比Reno、Cubic与BBR等现代算法优劣。指出Linux默认使用Cubic，BBR适用于高带宽低丢包场景。结合生产实践，系统梳理关键内核参数调优策略：连接队列、TIME_WAIT管理、缓冲区设置及拥塞控制配置，强调...
-  views: '173'
+  views: '175'
 - title: 【计算基础｜网络10】TCP（中）：可靠传输
   link: https://blog.csdn.net/Lvyizhuo/article/details/167578057
   date: '2026-10-11'
@@ -454,7 +454,7 @@ articles:
   date: '2026-10-09'
   excerpt: HTTP/1.1 因队头阻塞、头部冗余与明文传输等结构性缺陷，催生了更高效的协议演进。HTTP/2 通过二进制分帧与多路复用解决应用层队头阻塞，实现单连接并行请求，并引入
     HPACK 压缩头部；但受限于 TCP，仍面临传输层队头阻塞与握手延迟问题。为此，HTTP/3 采用基于 UDP 的 QUIC ...
-  views: '141'
+  views: '142'
 - title: 【计算基础｜网络02】HTTP 原理：报文结构、方法语义与状态码
   link: https://blog.csdn.net/Lvyizhuo/article/details/167282540
   date: '2026-10-08'
@@ -482,18 +482,18 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/166256813
   date: '2026-09-21'
   excerpt: 本文详解HTTP接口实战中的三大核心问题：接口测试（用Apifox/Postman自动化+断言）、鉴权机制（对比Cookie+Session与JWT优劣及实现）、跨域问题（CORS预检与配置）。通过FastAPI搭建实验服务，演示登录、鉴权、限流、Webhook等真实场景，附状态码排错表，支持Pyt...
-  views: '566'
+  views: '568'
 - title: 【计算基础｜网络03】—— HTTP接口实战（上）：方法、参数位置、请求头与请求体.md
   link: https://blog.csdn.net/Lvyizhuo/article/details/166256745
   date: '2026-09-21'
   excerpt: 本文详解HTTP请求的组成结构——请求行、请求头、空行与请求体，并通过Python（requests/httpx）和curl实操演示参数在查询参数、路径、请求体、请求头中的位置。重点解析GET/POST/PUT/PATCH等方法语义差异，强调“安全”与“幂等”原则，澄清常见误区：参数不应仅按长短或保...
-  views: '460'
+  views: '461'
 - title: 【后端开发｜网络编程】—— 五种实时通信方案全解析：短轮询、长轮询、SSE、MQTT、WebSocket
   link: https://blog.csdn.net/Lvyizhuo/article/details/165997665
   date: '2026-09-19'
   excerpt: HTTP 只能拉，推送必须靠"一直开着的连接"。理解这一条，五种方案就都不是黑盒了。它们的差异只有两个变量：客户端多久问一次、连接能活多久。选型的速记：短轮询
     = 简单、长轮询 = 兼容、SSE = 单向省心、WebSocket = 双向、MQTT = 设备规模。连接一长，运维成本就从 QPS 转移...
-  views: '749'
+  views: '750'
 - title: 【AI应用开发｜Agent记忆】—— Codex 与 Claude Code 持久化记忆对比：两条不用向量库的路线
   link: https://blog.csdn.net/Lvyizhuo/article/details/165997207
   date: '2026-09-19'
@@ -509,13 +509,13 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/165891463
   date: '2026-09-18'
   excerpt: 本文从函数一等公民与闭包原理出发，深入解析装饰器的本质，揭示@语法糖背后的高阶函数与闭包机制。通过手写装饰器、参数化设计、叠加顺序分析，系统梳理6个可复用工程模板与10大常见陷阱，强调functools.wraps在保持元数据完整性中的关键作用，并结合标准库实践，实现日志、缓存、异步等场景的可靠应用...
-  views: '154'
+  views: '155'
 - title: 【大模型基础｜推理篇04】—— Prefix Caching 与 KV Cache：搞懂什么被存下来、谁在复用、什么时候能命中
   link: https://blog.csdn.net/Lvyizhuo/article/details/165728405
   date: '2026-09-17'
   excerpt: 本文厘清KV Cache（存什么）与Prefix Caching（怎么复用）的本质区别：前者是注意力机制中缓存的历史键值对，后者是跨请求复用这些缓存的调度策略。KV
     Cache解决重复计算问题，将复杂度从O(t²)降至线性；而Prefix Caching通过共享相同前缀的KV Cache，显著降低P...
-  views: '414'
+  views: '415'
 - title: 【大模型基础｜大模型API上】—— 大模型对话三套主流接口协议拆解：Anthropic Messages vs OpenAI Chat Completions
     vs Responses
   link: https://blog.csdn.net/Lvyizhuo/article/details/165623464
@@ -562,7 +562,7 @@ articles:
   date: '2026-09-06'
   excerpt: LangChain 通过人工介入（HITL）机制，让 Agent 在执行删除、支付、发邮件等不可逆操作前暂停，等待审批后继续。技术核心是 LangGraph
     的 interrupt() 配合 Checkpointer 保存状态，支持在工具内部中断或通过 interrupt_before/after ...
-  views: '288'
+  views: '290'
 - title: 【LangChain进阶03：Long-term memory】—— LangChain 跨会话存储（Store）实战：让 Agent 记住你，而不是只记住对话
   link: https://blog.csdn.net/Lvyizhuo/article/details/164337623
   date: '2026-09-06'
@@ -580,7 +580,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/164337569
   date: '2026-09-05'
   excerpt: 单Agent因上下文过长、工具过多易“分心”，多Agent通过“专而精”分工解决。实现方式包括把子Agent包装成工具、用name区分Agent及Middleware路由。架构模式有协调者、接力、辩论及官方Subagents、Handoffs、Skills、Router四模式，需按场景权衡复杂度与效...
-  views: '223'
+  views: '224'
 - title: 【LangChain中间件01】—— LangChain 中间件入门：六个钩子让 Agent 可插拔
   link: https://blog.csdn.net/Lvyizhuo/article/details/164334619
   date: '2026-09-04'
@@ -654,7 +654,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/163729052
   date: '2026-08-13'
   excerpt: 文章摘要： 本文深入解析了C、Java、Python三种主流语言的本质区别，聚焦于编译型、解释型和混合型语言的执行机制。C语言是纯编译型，直接生成机器码，执行快但不跨平台；Java是混合型，先编译为字节码再由JVM解释执行，兼顾性能和跨平台；Python是解释型，逐行翻译执行，开发效率高但运行慢。文...
-  views: '417'
+  views: '418'
 - title: 【Git实战技巧01】—— 团队协作必看！Git提交历史规范用法，告别杂乱日志
   link: https://blog.csdn.net/Lvyizhuo/article/details/162913481
   date: '2026-07-15'
@@ -669,13 +669,13 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/162637296
   date: '2026-07-06'
   excerpt: 摘要： 大模型部署与微调的显存占用有固定规律，核心公式为“显存(GB)=参数量(B)×单参数字节数”，不同精度（FP16/INT8/INT4）对应不同字节数。推理显存包括权重、KV缓存和激活值，而微调显存更高，需额外考虑梯度和优化器状态。LoRA微调通过冻结主干模型、仅训练两个低秩矩阵大幅降低显存，...
-  views: '437'
+  views: '439'
 - title: 【终端效率工具01】—— Starship：Rust 打造的极速终端提示符，配置从入门到实战
   link: https://blog.csdn.net/Lvyizhuo/article/details/162541037
   date: '2026-07-03'
   excerpt: Starship 是一款基于 Rust 开发的跨平台终端提示符工具，以极速启动、简单配置和美观主题著称。文章详细介绍了 Starship 的安装方法（支持
     macOS/Linux/Windows）、核心配置文件位置（~/.config/starship.toml）以及核心概念 format 字段的用...
-  views: '771'
+  views: '773'
 - title: 【LeetCode02】—— 两数之和：哈希表入门经典详解
   link: https://blog.csdn.net/Lvyizhuo/article/details/161898065
   date: '2026-06-11'
@@ -709,7 +709,7 @@ articles:
   date: '2026-06-09'
   excerpt: 摘要 本文深入解析 Claude Code 的 10 个内置技能，帮助用户突破基础使用，掌握完整工作流。核心内容包括： 验证三件套：/run
     启动应用查看效果；/verify 严格验证变更有效性，区分 PASS/FAIL/BLOCKED/SKIP 状态；/init 生成项目配置文件 CLAUDE.m...
-  views: '1079'
+  views: '1080'
 - title: 【Kubernetes02】—— 使用 kubeadm 从零搭建 K8s 集群（实操避坑版）
   link: https://blog.csdn.net/Lvyizhuo/article/details/161804529
   date: '2026-06-08'
@@ -732,18 +732,18 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/161256624
   date: '2026-05-20'
   excerpt: 文章摘要 sherpa-onnx是一个专注于语音识别(ASR)模型高效推理的开源库，由k2-fsa项目组维护。它基于ONNX Runtime，支持将多种ASR模型(如Paraformer、Whisper等)导出为ONNX格式进行跨平台部署。主要特点包括：轻量级(不依赖PyTorch)、支持多平台(L...
-  views: '2345'
+  views: '2363'
 - title: 【语音识别】— FunASR 项目详解与 Fun-ASR-Nano 实战
   link: https://blog.csdn.net/Lvyizhuo/article/details/161256550
   date: '2026-05-20'
   excerpt: FunASR是阿里达摩院开源的端到端语音识别工具包，集成了语音活动检测(VAD)、语音识别(ASR)、标点恢复等功能。本文重点介绍了轻量级模型Fun-ASR-Nano的使用方法，包括环境搭建、AutoModel机制、热词增强等特性，并提供了完整的实战代码示例。文章还分享了处理长音频时的OOM避坑技巧...
-  views: '2727'
+  views: '2731'
 - title: 【RAG进阶03】—— RAGFlow — 当 RAG 引擎学会了“看懂“文档
   link: https://blog.csdn.net/Lvyizhuo/article/details/161186023
   date: '2026-05-19'
   excerpt: RAGFlow：深度文档理解的RAG引擎 RAGFlow是一款开箱即用的RAG引擎，其核心创新在于"深度文档理解"技术。与传统RAG框架不同，它针对不同文档类型（论文、法律文书、PPT等）提供专门的解析模板，在切块前就保留文档的语义结构，解决了常规RAG系统中表格错乱、图片丢失等痛点。
     该引擎采用微...
-  views: '222'
+  views: '223'
 - title: 【RAG进阶04】—— RAG 技术选型 — 传统 RAG、GraphRAG、LlamaIndex、RAGFlow 怎么选？
   link: https://blog.csdn.net/Lvyizhuo/article/details/161186063
   date: '2026-05-19'
@@ -766,13 +766,13 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/161053832
   date: '2026-05-13'
   excerpt: 文章摘要： LangSmith是专为LLM应用开发设计的全生命周期观测平台，提供四大核心功能：链路追踪(Tracing)、效果评估(Evaluation)、提示词管理和监控。它能解决开发者最头疼的问题——快速定位LLM应用中的错误来源，无论是prompt问题、检索上下文还是模型异常。平台支持多种开发...
-  views: '470'
+  views: '472'
 - title: 【PaddleOCR教程01】PP-OCRv5 全面指南：从模型架构到实战部署
   link: https://blog.csdn.net/Lvyizhuo/article/details/161052840
   date: '2026-05-13'
   excerpt: 本文全面介绍了PaddleOCR 3.5.0中的PP-OCRv5模型，包括其架构特点、性能提升和使用方法。主要内容包括：1) PP-OCRv5相比v4在检测和识别精度上的显著提升；2)
     详细的环境搭建指南和常见问题解决方案；3) 完整的模型体系说明，涵盖文本检测、识别及辅助预处理模型；4) 核心AP...
-  views: '2542'
+  views: '2545'
 - title: 【全栈开发03】—— FastAPI 实战：从 Flask 迁移到 FastAPI，我踩过的坑和学到的东西
   link: https://blog.csdn.net/Lvyizhuo/article/details/160990333
   date: '2026-05-11'
@@ -795,7 +795,7 @@ articles:
   date: '2026-05-09'
   excerpt: 本文详细介绍了在Ubuntu 24.04系统上安装配置Docker Desktop的全过程，重点解决了登录报错问题，并区分了Docker CLI与Docker
     AI(Gordon)的功能差异。安装步骤包括卸载旧版、添加官方源、安装依赖等关键操作，特别强调了pass和gnupg2的必要性。针对常见的登...
-  views: '624'
+  views: '626'
 - title: 【Ubuntu实用工具】—— 高颜值实用ls命令工具lsd
   link: https://blog.csdn.net/Lvyizhuo/article/details/160852470
   date: '2026-05-07'
@@ -807,7 +807,7 @@ articles:
   date: '2026-04-27'
   excerpt: vLLM 是一个高性能开源推理引擎，通过借鉴虚拟内存的分页思想，采用 PagedAttention 技术显著降低 KV Cache 显存浪费（从60%-80%降至4%以下），实现更高吞吐与并发。它支持连续批处理、多
     LoRA、OpenAI 兼容接口及多种硬件，可高效运行 Hugging Face 模...
-  views: '709'
+  views: '711'
 - title: 【LamaIndex01】—— 用于RAG上下文增强型大语言模型应用程序的框架
   link: https://blog.csdn.net/Lvyizhuo/article/details/160541854
   date: '2026-04-27'
@@ -829,12 +829,12 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/160362554
   date: '2026-04-21'
   excerpt: 本文详解LoRA核心参数r（秩）与alpha（缩放系数）的原理与调参策略：r决定表达能力与参数量，建议4~64间根据任务复杂度选择；alpha需结合r理解，真正起作用的是比值α/r，推荐1~4区间，ms-swift默认α/r=4。强调α=2r仅为经验惯例，非铁律。提供三套可直接复用配置，并澄清常见误...
-  views: '790'
+  views: '792'
 - title: 【大模型应用开发】—— Context Engineering：从提示词到上下文工程：LLM应用落地的核心思维跃迁
   link: https://blog.csdn.net/Lvyizhuo/article/details/160345466
   date: '2026-04-20'
   excerpt: 文章摘要 随着大语言模型(LLM)应用复杂度提升，单纯的提示词优化已无法满足需求，上下文工程(Context Engineering)应运而生。它从静态的"写提示词"升级为动态管理所有输入信息，通过7大核心组件（指令、知识、工具、记忆、状态、查询及隐藏组件）的结构化组合，解决长上下文臃肿、注意力漂移...
-  views: '643'
+  views: '644'
 - title: 【Node.js包管理02】—— 从npm迁移到pnpm：高效包管理的实战指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/160260751
   date: '2026-04-20'
@@ -850,7 +850,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/160257454
   date: '2026-04-19'
   excerpt: 本文是ms-swift 3.12命令行参数的完整指南，系统整理了四大类参数：基本参数、模型参数、数据参数和训练参数。重点标注了核心参数（如模型类型、微调方式、量化配置等），详细说明了参数传递规则和取值要求。内容涵盖模型训练、推理、量化全流程，包含参数说明、可选值和默认设置，可直接用于实际项目。特别适...
-  views: '664'
+  views: '666'
 - title: 【大模型基础｜微调实战01】—— ms-swift-3.12入门：安装、快速上手
   link: https://blog.csdn.net/Lvyizhuo/article/details/160256916
   date: '2026-04-18'
@@ -860,7 +860,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/160256948
   date: '2026-04-18'
   excerpt: 本文基于MS-Swift框架实战，聚焦LoRA微调中最关键的两个参数`lora_rank (r)`和`lora_alpha`，从原理到实战，讲清作用、关系、调参技巧，适配Qwen-1.8B等小模型、医疗等垂直领域场景，看完直接套用。
-  views: '866'
+  views: '869'
 - title: 【大模型微调与部署03】—— ms-swift-4.1命令行参数（训练、推理、对齐、量化、部署全参数）
   link: https://blog.csdn.net/Lvyizhuo/article/details/160254064
   date: '2026-04-17'
@@ -870,12 +870,12 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/160252964
   date: '2026-04-17'
   excerpt: 本文介绍了MS-Swift框架如何配置医疗对话数据集，重点解析了4种支持的数据格式（Messages/ShareGPT/Alpaca/Query-Response）和3种接入方式。针对医疗多轮对话和身份认知数据集，提供了正确的dataset_info.json配置示例，包含字段映射规则和训练命令。特...
-  views: '1305'
+  views: '1306'
 - title: 【终端效率工具01】—— Yazi：Rust 编写的现代化终端文件管理器，告别繁琐操作
   link: https://blog.csdn.net/Lvyizhuo/article/details/160216054
   date: '2026-04-16'
   excerpt: Yazi是一款基于Rust编写的现代化终端文件管理器，以其高效流畅的操作体验和强大的功能特性脱颖而出。它采用异步I/O架构，支持极速加载和预览各种文件类型（包括图片、视频、PDF等），无需启动外部程序。Yazi提供Vim式键盘操作、多工具联动（集成fzf/zoxide/fd/rg等）、多标签页支持和...
-  views: '767'
+  views: '769'
 - title: 【Linux进阶01】—— tmux原理与实战教程
   link: https://blog.csdn.net/Lvyizhuo/article/details/160215130
   date: '2026-04-16'
@@ -900,7 +900,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/159617115
   date: '2026-03-29'
   excerpt: 本文是一篇MySQL入门教程，适合零基础新手学习。文章首先介绍如何创建数据库和表，然后重点讲解MySQL的核心操作：增删改查（CRUD），包括插入数据(INSERT)、查询数据(SELECT)、修改数据(UPDATE)和删除数据(DELETE)的基本语法和使用场景。文中提供了大量可直接执行的SQL示...
-  views: '624'
+  views: '625'
 - title: 【面试题05】—— MySQL+Redis+PostgreSQL 核心面试题=索引优化+持久化+向量存储
   link: https://blog.csdn.net/Lvyizhuo/article/details/159537393
   date: '2026-03-28'
@@ -927,7 +927,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/159513614
   date: '2026-03-26'
   excerpt: 本文总结了技术面试常见问题，涵盖异步处理、事务、Redis、数据库、大模型及综合场景六大模块。异步处理部分解析了其概念、实现方式及失败处理方案；事务部分详解了ACID特性、隔离级别及分布式事务方案；Redis章节介绍了数据结构、持久化机制及分布式锁实现；数据库部分聚焦索引优化与分库分表；大模型部分阐...
-  views: '863'
+  views: '864'
 - title: 【计算机网络基础01】—— 深入理解TCP/IP协议栈：互联网通信的基石
   link: https://blog.csdn.net/Lvyizhuo/article/details/159498756
   date: '2026-03-26'
@@ -947,12 +947,12 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/159355791
   date: '2026-03-22'
   excerpt: 阿里云学生认证2026最新教程：在校大学生可领取300元无门槛代金券+低价云服务器（年付低至99元）。认证条件包括全日制学籍、个人实名认证和18-28岁年龄限制。通过支付宝扫码5分钟即可完成认证，自动发放优惠券。推荐选购2核2G配置服务器，用券后近乎免费。常见问题包括学籍不一致、毕业失效等，需注意实...
-  views: '14015'
+  views: '14031'
 - title: 阿里云大模型工程师 ACA 认证通关笔记｜思维导图 + 逐章精讲 + 一站式复习（附开源地址）
   link: https://blog.csdn.net/Lvyizhuo/article/details/159355669
   date: '2026-03-22'
   excerpt: 本文分享一套阿里云大模型工程师 ACA 认证完整学习资料，包含10 章体系化思维导图 + 逐章详细笔记，覆盖大模型基础、应用场景、API 调用、提示词工程、RAG、微调、Agent、安全合规等全考点。文中直接展示前两章思维导图框架与核心笔记，可快速上手复习。资料免费开源、拿来即用，适合备考、系统入门...
-  views: '2059'
+  views: '2063'
 - title: 【JAVA基础13】—— JAVA数组从入门到实战：一篇吃透核心用法
   link: https://blog.csdn.net/Lvyizhuo/article/details/159174422
   date: '2026-03-18'
@@ -972,7 +972,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/159119496
   date: '2026-03-16'
   excerpt: 本文介绍了Java中四种进制的表示和转换方法，帮助开发者高效处理底层协议、权限校验等问题。重点讲解了二进制（0b前缀）、八进制（0前缀）、十进制（无前缀）和十六进制（0x前缀）的声明方式，以及使用Integer工具类进行进制转换的技巧。文章还提供了避坑指南，如避免误用八进制（数字前加0）和利用下划线...
-  views: '507'
+  views: '508'
 - title: 【JAVA基础09】—— 赋值与三元运算符：从基础到实操的避坑指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/159089360
   date: '2026-03-15'
@@ -989,7 +989,7 @@ articles:
   date: '2026-03-14'
   excerpt: 摘要： 知识管理的核心是高效复用而非堆积。本文提出一套基于PARA分类法的极简管理方法论： 分类架构：用Projects（项目）、Areas（领域）、Resources（资源）、Archives（归档）四大类构建导航系统，层级不超过3层；
     记录规范：统一命名格式，采用4要素模板（标题/来源/要点/应...
-  views: '2284'
+  views: '2287'
 - title: 【JAVA基础07】—— Java 算术运算符全解析：从基础到避坑，实战必备
   link: https://blog.csdn.net/Lvyizhuo/article/details/159054098
   date: '2026-03-14'
@@ -1016,7 +1016,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/158966273
   date: '2026-03-12'
   excerpt: 本文深入解析Java的核心原理与架构体系。首先通过"工具箱+运行环境+翻译官"的比喻，清晰区分JDK、JRE和JVM的关系及作用，揭示Java跨平台的本质。其次对比编译型与解释型语言的差异，阐明Java"先编译后解释"的混合执行模式。针对企业应用场景，推荐OpenJDK作为首选JDK发行版，并说明其...
-  views: '1605'
+  views: '1607'
 - title: 【JAVA基础02】—— 数据类型与变量全解析
   link: https://blog.csdn.net/Lvyizhuo/article/details/158931194
   date: '2026-03-11'
@@ -1037,7 +1037,7 @@ articles:
   date: '2026-03-09'
   excerpt: 本文系统梳理了Java编程语言的基础核心知识点，主要包括五个方面：1) Java技术栈与程序结构，介绍JDK、JRE、JVM等组件和开发环境选择；2)
     核心语言要素，详细讲解关键字、运算符、变量和数据类型；3) 流程控制语句，涵盖分支与循环结构；4) 数组的使用方法；5) 字符串处理的核心技术。文章...
-  views: '574'
+  views: '575'
 - title: 【AI开发】—— 山东省智能政策助手部署实战：从 0 到 1 上线与更新避坑指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/158777202
   date: '2026-03-07'
@@ -1083,58 +1083,58 @@ articles:
   date: '2026-02-26'
   excerpt: 简单来说，**Agent Skills 是包含指令、脚本、资源的标准化文件夹**，GitHub Copilot 能根据任务相关性自动加载这些技能，完成专业化的开发任务。它是一套**开放标准**，不仅能在
     VS Code 的 Copilot 中使用，还能无缝兼容 Copilot CLI、Copilot...
-  views: '3803'
+  views: '3806'
 - title: 【Copilot配置】—— Copilot 设置全解析 + 最佳实践｜解锁 AI 辅助开发效率天花板
   link: https://blog.csdn.net/Lvyizhuo/article/details/158383327
   date: '2026-02-25'
   excerpt: '# Copilot 设置全解析 + 最佳实践｜解锁 AI 辅助开发效率天花板使用 GitHub Copilot 有一段时间的开发者，大概率会有一个共同感受：默认设置能满足基础需求，但想要让它真正贴合自己的开发习惯、兼顾效率与安全，就必须深入挖掘其设置面板的细节。很多人忽略了
     Copilot 丰富的可...'
-  views: '2798'
+  views: '2802'
 - title: 【Copilot配置】—— copilot-instructions.md vs AGENTS.md vs .instructions.md三种指令文件解析与配置
   link: https://blog.csdn.net/Lvyizhuo/article/details/158382558
   date: '2026-02-25'
   excerpt: 本文解析了Copilot指令文件的三种类型：.github/copilot-instructions.md（项目全局规则）、AGENTS.md（Agent任务配置）和.instructions.md（目录级规则）。通过表格对比了三者的定位、生效范围和使用场景，并提供了Python项目的实战配置示例。...
-  views: '3736'
+  views: '3737'
 - title: 【Ubuntu实用工具】—— Gnome拓展管理器及实用拓展
   link: https://blog.csdn.net/Lvyizhuo/article/details/158322723
   date: '2026-02-23'
   excerpt: Ubuntu系统通过Gnome拓展管理器可轻松安装和管理桌面拓展，显著提升使用体验。本文详细介绍拓展管理器的安装方法（支持APT和Flatpak两种方式）及基础使用指南，并分类推荐9款实用拓展：效率类如Dash
     to Panel和PaperWM优化多任务处理；美化类如Hanabi动态壁纸增强视觉体验...
-  views: '2083'
+  views: '2086'
 - title: 【Ubuntu实用工具】—— Fcitx5 输入法安装与完整配置指南（新手友好+避坑版）
   link: https://blog.csdn.net/Lvyizhuo/article/details/158322639
   date: '2026-02-23'
   excerpt: Ubuntu系统Fcitx5输入法安装与配置指南 本文详细介绍了在Ubuntu系统上安装和配置Fcitx5输入法的完整流程。主要内容包括： Fcitx5优势：相比默认IBus和旧版Fcitx4，Fcitx5具有更快的响应速度、更好的兼容性和丰富的定制功能。
     安装步骤： 先卸载旧版Fcitx4 安装F...
-  views: '10227'
+  views: '10246'
 - title: 【OpenCode插件】—— oh-my-opencode详解及使用
   link: https://blog.csdn.net/Lvyizhuo/article/details/158010762
   date: '2026-02-14'
   excerpt: 摘要： Oh My OpenCode (OMO) 是 OpenCode 的增强插件，将其升级为全流程 AI 开发团队。OMO 通过 11 个专业智能体（如
     Sisyphus、Atlas、Hephaestus）分工协作，覆盖规划、编码、调试等环节，支持多模型切换（Claude、GPT、Gemini 等...
-  views: '10109'
+  views: '10110'
 - title: 【AI开发】—— ReAct Agent模式自主规划智能体架构详解
   link: https://blog.csdn.net/Lvyizhuo/article/details/158038860
   date: '2026-02-14'
   excerpt: 在AI智能体（Agent）爆发的今天，我们聊到的Manus、AutoGPT、GPT-4o Agent，甚至LangChain里的各类工具调用框架，背后都藏着一个共同的“底层密码”——ReAct。很多人第一次接触ReAct，会把它和具体的智能体产品混淆（比如之前有人问“Manus是不是ReAct的一种...
-  views: '1231'
+  views: '1232'
 - title: 【AI开发】——Agent开发框架之Agent SDK详解
   link: https://blog.csdn.net/Lvyizhuo/article/details/158010594
   date: '2026-02-13'
   excerpt: 摘要： Agent SDK是降低AI智能体开发门槛的工具包，封装了核心组件和工作流程，让开发者无需从零造轮子。它连接大语言模型（LLM）与外部工具，支持智能体生命周期管理、工具集成、多智能体协作等功能，显著提升开发效率。主流选项包括OpenAI
     Agents SDK（多Agent协作）、Micros...
-  views: '2300'
+  views: '2302'
 - title: 【OpenCode插件】—— Superpowers的Skills详细介绍与使用
   link: https://blog.csdn.net/Lvyizhuo/article/details/158010538
   date: '2026-02-13'
   excerpt: Superpowers工具安装完成，提供14个核心开发技能，覆盖从头脑风暴到代码验证的全流程。安装过程顺利通过4个关键步骤验证，无需额外排查。技能包括创意激发、并行任务处理、Git管理、测试驱动开发等实用功能，通过简单命令即可加载使用。所有功能需重启OpenCode后生效，支持后续通过git
     pul...
-  views: '11443'
+  views: '11444'
 - title: 【手搓项目-AI政策咨询智能体】—— 多模态处理01：图片识别功能落地实录
   link: https://blog.csdn.net/Lvyizhuo/article/details/157981087
   date: '2026-02-11'
   excerpt: 摘要：本文详细介绍了为AI政策咨询智能体集成图片识别功能的实现过程。文章首先分析了图片识别在政策咨询场景中的必要性，指出用户常通过图片咨询家电补贴、发票验证等问题。技术方案采用阿里云DashScope的多模态模型，支持Base64和URL两种输入方式，实现分层架构设计。重点拆解了前端图片处理、后端控...
-  views: '1838'
+  views: '1839'
 - title: 【AI开发】—— Spring AI 入门指南：核心特性与基础用法实战
   link: https://blog.csdn.net/Lvyizhuo/article/details/157981029
   date: '2026-02-11'
@@ -1161,23 +1161,23 @@ articles:
   date: '2026-02-03'
   excerpt: OpenCode双插件协同开发指南：Oh My OpenCode（OMOC）与Superpowers的完美配合 核心要点： 定位互补：OMOC是"项目开发总指挥"负责效率提升，Superpowers是"代码质检员"确保规范
     协同优势：单用OMOC代码质量差，单用Superpowers效率低，组合使用...
-  views: '7422'
+  views: '7423'
 - title: 【AI开发】—— OpenCode Superpowers 插件安装+使用全指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/157685664
   date: '2026-02-03'
   excerpt: 《OpenCode Superpowers插件安装使用指南》介绍了这款能提升AI编程工程化能力的插件。文章详细讲解了安装步骤，包括克隆仓库、创建符号链接和验证安装，并演示了如何使用TDD、代码审查等内置技能优化开发流程。该插件能自动遵循软件工程最佳实践，显著提升代码质量和开发效率，适合个人及团队使用...
-  views: '15460'
+  views: '15463'
 - title: 【Node.js管理01】—— Ubuntu系统使用nvm管理Node.js多版本，版本切换一键搞定（实操完整版）
   link: https://blog.csdn.net/Lvyizhuo/article/details/157653311
   date: '2026-02-02'
   excerpt: 本文介绍在Ubuntu系统中使用nvm管理Node.js多版本的完整方案。首先强调nvm的优势：解决版本冲突、灵活切换、隔离全局包。详细步骤包括：1)彻底清理旧Node环境；2)安装配置nvm；3)安装多版本Node并进行版本切换；4)处理全局包适配问题；5)常见问题排查。最后提供nvm常用命令速查...
-  views: '1449'
+  views: '1451'
 - title: 【AI开发】—— OpenCode的安装与使用
   link: https://blog.csdn.net/Lvyizhuo/article/details/157652092
   date: '2026-02-02'
   excerpt: 《开源AI编码助手OpenCode全攻略》摘要： 本文详细介绍了开源AI编程工具OpenCode的完整使用流程。首先强调安装前的两项准备：选择适配的终端模拟器（推荐WezTerm/Alacritty）和获取LLM
     API密钥（新手建议用OpenCode Zen）。接着提供多平台安装方案，包括通用一键...
-  views: '2567'
+  views: '2568'
 - title: 【阿里云服务器】—— 云服务器 ECS搭建与使用
   link: https://blog.csdn.net/Lvyizhuo/article/details/157552745
   date: '2026-01-30'
@@ -1197,18 +1197,18 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/157432322
   date: '2026-01-27'
   excerpt: 摘要 RAG（检索增强生成）技术通过将外部知识库与LLM结合，有效解决大语言模型的知识幻觉和过期问题。其核心是"检索-生成"两阶段流程：离线构建向量化知识库，在线检索相关片段并生成回答。相比微调和Prompt硬塞方案，RAG在准确性、灵活性和成本间取得平衡。本文提供从原型到生产的全栈技术选型建议，并...
-  views: '988'
+  views: '990'
 - title: 【大模型基础｜推理篇00】—— Ollama部署本地大模型
   link: https://blog.csdn.net/Lvyizhuo/article/details/157399944
   date: '2026-01-26'
   excerpt: 本文详细介绍Ollama本地部署大模型的全流程：从安装（支持多平台）、模型拉取与对话，到通过Modelfile固化参数配置，以及API调用（含OpenAI兼容接口）。适用于本地开发、数据隐私敏感场景及原型验证，强调配置显式化与性能优化，适合希望快速在本地运行开源大模型的开发者。
-  views: '1441'
+  views: '1444'
 - title: 【个人网站搭建】—— Academic Pages 个人学术网站完整配置指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/157391122
   date: '2026-01-26'
   excerpt: 📚 Academic Pages 学术网站模板 核心功能 基于 Jekyll + GitHub Pages 的学术网站解决方案 提供论文展示、项目介绍、教学经历等模块
     支持响应式设计和多终端适配 部署方式 GitHub Pages 自动部署（推荐） 使用模板创建仓库 自动构建发布 本地Jekyll环...
-  views: '1763'
+  views: '1764'
 - title: 【JAVA开发】—— HTTP请求参数及类型
   link: https://blog.csdn.net/Lvyizhuo/article/details/157295268
   date: '2026-01-25'
@@ -1223,7 +1223,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/157293376
   date: '2026-01-24'
   excerpt: 本文深入解析Java面向对象编程的三大核心特性（封装、继承、多态）和UML类图关系。封装通过隐藏实现细节、暴露接口降低耦合度；继承实现代码复用与功能扩展；多态则通过方法重写和向上转型实现"同一调用，不同效果"。类图以三层矩形框可视化类结构，并展示泛化（继承）、实现、关联等六种类间关系，是设计Java...
-  views: '1341'
+  views: '1342'
 - title: 【JAVA基础】—— 类与对象
   link: https://blog.csdn.net/Lvyizhuo/article/details/157292639
   date: '2026-01-24'
@@ -1244,18 +1244,18 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/157249509
   date: '2026-01-22'
   excerpt: 本文摘要介绍了一个严苛精准的学术审稿人角色设定及其系统化评审流程。该角色要求具备前沿洞察力、理论功底和逻辑审查能力，强调对研究原创性、方法论严谨性、数据分析等核心要素的严格评估。审稿流程分为明确输入和分析搜索两个阶段，最终生成结构化报告，包含综合评估、必须解决的核心问题和其他改进建议三部分。报告要求...
-  views: '8574'
+  views: '8597'
 - title: 【JAVA开发】—— Apifox接口工具
   link: https://blog.csdn.net/Lvyizhuo/article/details/157249080
   date: '2026-01-22'
   excerpt: Apifox是一款全生命周期API管理工具，集设计、Mock、调试、测试、文档功能于一体。核心优势包括多协议支持、智能Mock服务、自动化测试和团队协作能力。安装后通过新建项目→设计接口→Mock调试→自动化测试→文档生成的流程，实现高效API管理。支持可视化接口设计、自定义Mock规则、批量测试场...
-  views: '1850'
+  views: '1852'
 - title: 【开发工具｜Maven】—— Java开发：Maven核心用法与实战指南
   link: https://blog.csdn.net/Lvyizhuo/article/details/157207460
   date: '2026-01-21'
   excerpt: Maven 通过 GAV 坐标、依赖解析与生命周期管理，将构建过程转化为可复现的声明式配置。本文系统讲解坐标规范、依赖调解、多模块聚合等核心用法，结合实战项目演示
     Maven 3.10.1 + JDK 17/21 环境下的完整构建流程，解决依赖冲突、版本不一致等常见问题，助力开发者掌握从 POM 到...
-  views: '472'
+  views: '473'
 - title: 【JAVA开发】—— Git常用操作
   link: https://blog.csdn.net/Lvyizhuo/article/details/157178989
   date: '2026-01-20'
@@ -1281,7 +1281,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/149192547
   date: '2025-07-08'
   excerpt: Vim编辑器操作指南摘要（150字） Vim是Linux内置的文本编辑器，拥有三种模式：正常模式（默认模式，进行快捷操作）、编辑模式（按i进入，修改内容）和终端模式（按:进入，执行命令）。三种模式通过i、Esc和:相互转换。文件打开方式包括直接打开(vim路径)、指定行打开(vim+行号路径)和关键...
-  views: '578'
+  views: '579'
 - title: 【Linux】—— Linux常用操作
   link: https://blog.csdn.net/Lvyizhuo/article/details/144236510
   date: '2024-12-04'
@@ -1312,7 +1312,7 @@ articles:
   link: https://blog.csdn.net/Lvyizhuo/article/details/143097956
   date: '2024-10-20'
   excerpt: 次模性描述集合函数的边际收益递减特性，广泛应用于影响力最大化问题。在社交网络中，传播模型常具单调次模性，即新增节点带来的影响随已有影响范围扩大而递减。该性质保证贪心算法能以近似最优解高效求解，显著提升信息传播效率，是组合优化中的核心理论基础。
-  views: '1193'
+  views: '1194'
 - title: 【数据挖掘｜影响力最大化】——影响力扩展度计算（蒙特卡洛模拟近似）
   link: https://blog.csdn.net/Lvyizhuo/article/details/143084663
   date: '2024-10-19'
